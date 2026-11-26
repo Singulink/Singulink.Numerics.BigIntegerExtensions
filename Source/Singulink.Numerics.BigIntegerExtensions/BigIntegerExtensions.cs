@@ -417,7 +417,7 @@ public static partial class BigIntegerExtensions
         {
             layout = BitsLayout.UInt32Array;
         }
-        else if (BitConverter.IsLittleEndian || IntPtr.Size is 4)
+        else if (BitConverter.IsLittleEndian || nint.Size is 4)
         {
             layout = BitsLayout.NativeUIntArray;
         }
