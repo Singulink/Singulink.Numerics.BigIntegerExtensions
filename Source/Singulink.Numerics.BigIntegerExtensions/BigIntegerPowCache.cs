@@ -117,7 +117,7 @@ public sealed class BigIntegerPowCache
             Array.Copy(_cache, newCache, _cache.Length);
 
             for (int i = _cache.Length; i < newCache.Length; i++)
-                newCache[i] = BigInteger.Pow(Basis, i);
+                newCache[i] = i is 0 ? BigInteger.One : newCache[i - 1] * Basis;
 
             _cache = newCache;
         }
