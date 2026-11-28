@@ -1,4 +1,4 @@
-﻿<Project Sdk="MSTest.Sdk/4.5.1">
+﻿<Project Sdk="MSTest.Sdk/4.5.3">
   <PropertyGroup>
     <TargetFrameworks>net48;net8.0</TargetFrameworks>
     <!-- .NET 11 changed BigInteger internals so also run tests on it when the SDK in use supports it -->
